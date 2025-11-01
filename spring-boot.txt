@@ -1,0 +1,10 @@
+Spring Boot — Quick summary
+
+- Open-source framework built on top of Spring to simplify creating production-ready, stand‑alone Java applications.
+- Auto-configuration: infers sensible defaults from project dependencies to reduce manual setup.
+- Embedded servers: supports Tomcat, Jetty, Undertow — apps can run as a single executable JAR.
+- Starters: opinionated dependency bundles (e.g., spring-boot-starter-web, spring-boot-starter-data-jpa) for easy setup and compatibility.
+- Production features: externalized configuration, health checks, metrics and monitoring via Spring Boot Actuator.
+- Java/annotation-first: minimal or no XML configuration; favors code-based config.
+- Opinionated defaults: convention-over-configuration with easy opt-out when customization is needed.
+- Best for microservices and REST APIs — speeds development and deployment.
